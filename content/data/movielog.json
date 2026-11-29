@@ -1,6 +1,18 @@
 [
   {
     "date": "2026-11-24T00:00:00.000Z",
+    "excerpt": "<p>In 1970s San Diego, top-rated anchorman Ron Burgundy meets his match when the station hires an ambitious woman who wants his chair.</p>",
+    "genres": [
+      "Comedy"
+    ],
+    "image": "/_astro/anchorman-the-legend-of-ron-burgundy-2004.fFybWiO9_Z27NQUn.png",
+    "slug": "anchorman-the-legend-of-ron-burgundy-2004",
+    "stars": 4.5,
+    "title": "Anchorman: The Legend of Ron Burgundy",
+    "year": "2004"
+  },
+  {
+    "date": "2026-11-24T00:00:00.000Z",
     "excerpt": "<p>A convict sent back from 2035 to trace the virus that wiped out most of humanity lands in the wrong year and ends up in an asylum.</p>",
     "genres": [
       "Mystery",
@@ -52,17 +64,5 @@
     "stars": 4,
     "title": "Killer Constable",
     "year": "1980"
-  },
-  {
-    "date": "2026-11-19T00:00:00.000Z",
-    "excerpt": "<p>In old Arizona, former lawman Randolph Scott hunts the seven men responsible for his wife’s death and crosses paths with a couple heading to California.</p>",
-    "genres": [
-      "Western"
-    ],
-    "image": "/_astro/7-men-from-now-1956.Ci4J5JbD_ZdTKic.png",
-    "slug": "7-men-from-now-1956",
-    "stars": 4.5,
-    "title": "7 Men from Now",
-    "year": "1956"
   }
 ]
