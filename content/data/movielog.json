@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-11-24T00:00:00.000Z",
+    "excerpt": "<p>A convict sent back from 2035 to trace the virus that wiped out most of humanity lands in the wrong year and ends up in an asylum.</p>",
+    "genres": [
+      "Mystery",
+      "Sci-Fi",
+      "Thriller"
+    ],
+    "image": "/_astro/12-monkeys-1995.C2i1PuBl_1f6YRC.png",
+    "slug": "12-monkeys-1995",
+    "stars": 2,
+    "title": "12 Monkeys",
+    "year": "1995"
+  },
+  {
     "date": "2026-11-23T00:00:00.000Z",
     "excerpt": "<p>In post-Civil War Arizona, Randolph Scott works both sides of a stage-line robbery planned by a crooked businessman and his gang, which includes Lee Marvin and Ernest Borgnine.</p>",
     "genres": [
@@ -50,20 +64,5 @@
     "stars": 4.5,
     "title": "7 Men from Now",
     "year": "1956"
-  },
-  {
-    "date": "2026-11-13T00:00:00.000Z",
-    "excerpt": "<p>A stranger uses rocks to the head and bodily fluids to reshape a dysfunctional Japanese family.</p>",
-    "genres": [
-      "Comedy",
-      "Drama",
-      "Horror",
-      "Thriller"
-    ],
-    "image": "/_astro/visitor-q-2001.B5UcXJ1W_203fwG.png",
-    "slug": "visitor-q-2001",
-    "stars": 3.5,
-    "title": "Visitor Q",
-    "year": "2001"
   }
 ]
