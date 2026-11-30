@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-11-28T00:00:00.000Z",
+    "excerpt": "<p>An experimental bio-weapon turns a Filipino town into flesh-eating zombies as scientists hunt for a cure, soldiers fight to contain it, and tourists try to survive.</p>",
+    "genres": [
+      "Action",
+      "Horror",
+      "Sci-Fi"
+    ],
+    "image": "/_astro/zombie-3-1988.IMWpVU6E_ZTaYQM.png",
+    "slug": "zombie-3-1988",
+    "stars": 2,
+    "title": "Zombie 3",
+    "year": "1988"
+  },
+  {
     "date": "2026-11-27T00:00:00.000Z",
     "excerpt": "<p>During a city-wide blackout, asylum escapees Jack Palance and Martin Landau lay siege to their new doctor’s suburban home.</p>",
     "genres": [
@@ -50,20 +64,5 @@
     "stars": 2,
     "title": "The Stranger Wore a Gun",
     "year": "1953"
-  },
-  {
-    "date": "2026-11-23T00:00:00.000Z",
-    "excerpt": "<p>A striking worker, her hoodlum kid brother, an unemployed architect, and a wanted killer cross paths over one day and night on a dead-end block of Manhattan’s East Side.</p>",
-    "genres": [
-      "Crime",
-      "Drama",
-      "Film-Noir",
-      "Romance"
-    ],
-    "image": "/_astro/dead-end-1937.DhHuu5z1_Z1XKOWS.png",
-    "slug": "dead-end-1937",
-    "stars": 3,
-    "title": "Dead End",
-    "year": "1937"
   }
 ]
