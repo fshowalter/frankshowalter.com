@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-11-27T00:00:00.000Z",
+    "excerpt": "<p>During a city-wide blackout, asylum escapees Jack Palance and Martin Landau lay siege to their new doctor’s suburban home.</p>",
+    "genres": [
+      "Drama",
+      "Horror",
+      "Thriller"
+    ],
+    "image": "/_astro/alone-in-the-dark-1982.B8WOHXvA_HBtiQ.png",
+    "slug": "alone-in-the-dark-1982",
+    "stars": 2,
+    "title": "Alone in the Dark",
+    "year": "1982"
+  },
+  {
     "date": "2026-11-24T00:00:00.000Z",
     "excerpt": "<p>In 1970s San Diego, top-rated anchorman Ron Burgundy meets his match when the station hires an ambitious woman who wants his chair.</p>",
     "genres": [
@@ -51,18 +65,5 @@
     "stars": 3,
     "title": "Dead End",
     "year": "1937"
-  },
-  {
-    "date": "2026-11-19T00:00:00.000Z",
-    "excerpt": "<p>A merciless Qing dynasty constable leads a dwindling squad to recover stolen gold and discovers, too late, that he has been descending into hell.</p>",
-    "genres": [
-      "Action",
-      "Drama"
-    ],
-    "image": "/_astro/killer-constable-1980.oaLTCSCT_ZomM7f.png",
-    "slug": "killer-constable-1980",
-    "stars": 4,
-    "title": "Killer Constable",
-    "year": "1980"
   }
 ]
