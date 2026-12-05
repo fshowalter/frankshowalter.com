@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-01T00:00:00.000Z",
+    "excerpt": "<p>Years after watching a man in a Santa suit murder his parents, a toy-store stock boy snaps when his boss makes him play Santa.</p>",
+    "genres": [
+      "Horror",
+      "Thriller"
+    ],
+    "image": "/_astro/silent-night-deadly-night-1984.BVWySmhD_E4ufo.png",
+    "slug": "silent-night-deadly-night-1984",
+    "stars": 3,
+    "title": "Silent Night, Deadly Night",
+    "year": "1984"
+  },
+  {
     "date": "2026-11-30T00:00:00.000Z",
     "excerpt": "<p>In lower Manhattan, an Italian boy and a Chinese girl fall in love while their older brothers’ gangs wage a turf war the bosses want stopped.</p>",
     "genres": [
@@ -52,19 +65,5 @@
     "stars": 4.5,
     "title": "Anchorman: The Legend of Ron Burgundy",
     "year": "2004"
-  },
-  {
-    "date": "2026-11-24T00:00:00.000Z",
-    "excerpt": "<p>A convict sent back from 2035 to trace the virus that wiped out most of humanity lands in the wrong year and ends up in an asylum.</p>",
-    "genres": [
-      "Mystery",
-      "Sci-Fi",
-      "Thriller"
-    ],
-    "image": "/_astro/12-monkeys-1995.C2i1PuBl_1f6YRC.png",
-    "slug": "12-monkeys-1995",
-    "stars": 2,
-    "title": "12 Monkeys",
-    "year": "1995"
   }
 ]
