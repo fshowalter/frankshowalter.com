@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-11-30T00:00:00.000Z",
+    "excerpt": "<p>In lower Manhattan, an Italian boy and a Chinese girl fall in love while their older brothers’ gangs wage a turf war the bosses want stopped.</p>",
+    "genres": [
+      "Crime",
+      "Drama",
+      "Romance"
+    ],
+    "image": "/_astro/china-girl-1987.Dp2X6pjm_1WX4cu.png",
+    "slug": "china-girl-1987",
+    "stars": 2.5,
+    "title": "China Girl",
+    "year": "1987"
+  },
+  {
     "date": "2026-11-28T00:00:00.000Z",
     "excerpt": "<p>An experimental bio-weapon turns a Filipino town into flesh-eating zombies as scientists hunt for a cure, soldiers fight to contain it, and tourists try to survive.</p>",
     "genres": [
@@ -15,7 +29,7 @@
   },
   {
     "date": "2026-11-27T00:00:00.000Z",
-    "excerpt": "<p>During a city-wide blackout, asylum escapees Jack Palance and Martin Landau lay siege to their new doctor’s suburban home.</p>",
+    "excerpt": "<p>During a citywide blackout, asylum escapees Jack Palance and Martin Landau lay siege to their new doctor’s suburban home.</p>",
     "genres": [
       "Drama",
       "Horror",
@@ -52,17 +66,5 @@
     "stars": 2,
     "title": "12 Monkeys",
     "year": "1995"
-  },
-  {
-    "date": "2026-11-23T00:00:00.000Z",
-    "excerpt": "<p>In post-Civil War Arizona, Randolph Scott works both sides of a stage-line robbery planned by a crooked businessman and his gang, which includes Lee Marvin and Ernest Borgnine.</p>",
-    "genres": [
-      "Western"
-    ],
-    "image": "/_astro/the-stranger-wore-a-gun-1953.CnbJn8ZQ_2b1pJn.png",
-    "slug": "the-stranger-wore-a-gun-1953",
-    "stars": 2,
-    "title": "The Stranger Wore a Gun",
-    "year": "1953"
   }
 ]
