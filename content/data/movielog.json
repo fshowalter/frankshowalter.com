@@ -1,5 +1,20 @@
 [
   {
+    "date": "2026-12-03T00:00:00.000Z",
+    "excerpt": "<p>Two days before Christmas, a charming crook posing as an insurance inspector forces a bank manager to help rob his own branch.</p>",
+    "genres": [
+      "Crime",
+      "Drama",
+      "Mystery",
+      "Thriller"
+    ],
+    "image": "/_astro/cash-on-demand-1961.BL6LwHHk_Z1K2x4E.png",
+    "slug": "cash-on-demand-1961",
+    "stars": 4,
+    "title": "Cash on Demand",
+    "year": "1961"
+  },
+  {
     "date": "2026-12-01T00:00:00.000Z",
     "excerpt": "<p>Years after watching a man in a Santa suit murder his parents, a toy-store stock boy snaps when his boss makes him play Santa.</p>",
     "genres": [
@@ -53,17 +68,5 @@
     "stars": 2,
     "title": "Alone in the Dark",
     "year": "1982"
-  },
-  {
-    "date": "2026-11-24T00:00:00.000Z",
-    "excerpt": "<p>In 1970s San Diego, top-rated anchorman Ron Burgundy meets his match when the station hires an ambitious woman who wants his chair.</p>",
-    "genres": [
-      "Comedy"
-    ],
-    "image": "/_astro/anchorman-the-legend-of-ron-burgundy-2004.fFybWiO9_Z27NQUn.png",
-    "slug": "anchorman-the-legend-of-ron-burgundy-2004",
-    "stars": 4.5,
-    "title": "Anchorman: The Legend of Ron Burgundy",
-    "year": "2004"
   }
 ]
