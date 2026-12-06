@@ -1,5 +1,20 @@
 [
   {
+    "date": "2026-12-05T00:00:00.000Z",
+    "excerpt": "<p>When a bank teller realizes the mall Santa outside his branch is planning a robbery, he hides most of the cash first and keeps it for himself, but the robber figures it out and comes for the money.</p>",
+    "genres": [
+      "Comedy",
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
+    "image": "/_astro/the-silent-partner-1978.CYZHHrZZ_Z1qQMFb.png",
+    "slug": "the-silent-partner-1978",
+    "stars": 2,
+    "title": "The Silent Partner",
+    "year": "1978"
+  },
+  {
     "date": "2026-12-03T00:00:00.000Z",
     "excerpt": "<p>Convinced the Antichrist will be born in Madrid on Christmas Day, a priest spends Christmas Eve committing as many evil acts as possible to gain Satan’s trust and learn the address.</p>",
     "genres": [
@@ -56,19 +71,5 @@
     "stars": 2.5,
     "title": "China Girl",
     "year": "1987"
-  },
-  {
-    "date": "2026-11-28T00:00:00.000Z",
-    "excerpt": "<p>An experimental bio-weapon turns a Filipino town into flesh-eating zombies as scientists hunt for a cure, soldiers fight to contain it, and tourists try to survive.</p>",
-    "genres": [
-      "Action",
-      "Horror",
-      "Sci-Fi"
-    ],
-    "image": "/_astro/zombie-3-1988.IMWpVU6E_ZTaYQM.png",
-    "slug": "zombie-3-1988",
-    "stars": 2,
-    "title": "Zombie 3",
-    "year": "1988"
   }
 ]
