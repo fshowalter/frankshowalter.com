@@ -1,6 +1,22 @@
 [
   {
     "date": "2026-12-03T00:00:00.000Z",
+    "excerpt": "<p>Convinced the Antichrist will be born in Madrid on Christmas Day, a priest spends Christmas Eve committing as many evil acts as possible to gain Satan’s trust and learn the address.</p>",
+    "genres": [
+      "Action",
+      "Comedy",
+      "Crime",
+      "Horror",
+      "Thriller"
+    ],
+    "image": "/_astro/the-day-of-the-beast-1995.NzQRKiMP_Z1jLc8f.png",
+    "slug": "the-day-of-the-beast-1995",
+    "stars": 4,
+    "title": "The Day of the Beast",
+    "year": "1995"
+  },
+  {
+    "date": "2026-12-03T00:00:00.000Z",
     "excerpt": "<p>Two days before Christmas, a charming crook posing as an insurance inspector forces a bank manager to help rob his own branch.</p>",
     "genres": [
       "Crime",
@@ -54,19 +70,5 @@
     "stars": 2,
     "title": "Zombie 3",
     "year": "1988"
-  },
-  {
-    "date": "2026-11-27T00:00:00.000Z",
-    "excerpt": "<p>During a citywide blackout, asylum escapees Jack Palance and Martin Landau lay siege to their new doctor’s suburban home.</p>",
-    "genres": [
-      "Drama",
-      "Horror",
-      "Thriller"
-    ],
-    "image": "/_astro/alone-in-the-dark-1982.B8WOHXvA_HBtiQ.png",
-    "slug": "alone-in-the-dark-1982",
-    "stars": 2,
-    "title": "Alone in the Dark",
-    "year": "1982"
   }
 ]
