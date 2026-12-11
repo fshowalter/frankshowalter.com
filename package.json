@@ -36,7 +36,7 @@
     "@types/node": "26.6.11",
     "eslint": "10.16.0",
     "eslint-plugin-astro": "3.2.3",
-    "eslint-plugin-better-tailwindcss": "4.11.0",
+    "eslint-plugin-better-tailwindcss": "4.12.0",
     "eslint-plugin-perfectionist": "5.14.0",
     "eslint-plugin-separate-type-imports": "git+https://github.com/fshowalter/eslint-plugin-separate-type-imports.git",
     "eslint-plugin-unicorn": "80.0.0",
