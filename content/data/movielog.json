@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-06T00:00:00.000Z",
+    "excerpt": "<p>As Christmas nears, Scotland Yard inspectors hunt a killer targeting men in Santa suits across London.</p>",
+    "genres": [
+      "Horror",
+      "Mystery"
+    ],
+    "image": "/_astro/dont-open-till-christmas-1984.BlfavLyZ_ZeUehi.png",
+    "slug": "dont-open-till-christmas-1984",
+    "stars": 2,
+    "title": "Don't Open Till Christmas",
+    "year": "1984"
+  },
+  {
     "date": "2026-12-05T00:00:00.000Z",
     "excerpt": "<p>When a bank teller realizes the mall Santa outside his branch is planning a robbery, he hides most of the cash first and keeps it for himself, but the robber figures it out and comes for the money.</p>",
     "genres": [
@@ -57,19 +70,5 @@
     "stars": 3,
     "title": "Silent Night, Deadly Night",
     "year": "1984"
-  },
-  {
-    "date": "2026-11-30T00:00:00.000Z",
-    "excerpt": "<p>In lower Manhattan, an Italian boy and a Chinese girl fall in love while their older brothers’ gangs wage a turf war the bosses want stopped.</p>",
-    "genres": [
-      "Crime",
-      "Drama",
-      "Romance"
-    ],
-    "image": "/_astro/china-girl-1987.Dp2X6pjm_1WX4cu.png",
-    "slug": "china-girl-1987",
-    "stars": 2.5,
-    "title": "China Girl",
-    "year": "1987"
   }
 ]
