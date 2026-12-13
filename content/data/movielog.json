@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-07T00:00:00.000Z",
+    "excerpt": "<p>Ricky recounts his older brother’s killing spree over footage recycled from the first film, then his own, “Garbage day!” included.</p>",
+    "genres": [
+      "Horror",
+      "Thriller"
+    ],
+    "image": "/_astro/silent-night-deadly-night-part-2-1987.B-L9flRm_Z2tFuu0.png",
+    "slug": "silent-night-deadly-night-part-2-1987",
+    "stars": 3.5,
+    "title": "Silent Night, Deadly Night Part 2",
+    "year": "1987"
+  },
+  {
     "date": "2026-12-06T00:00:00.000Z",
     "excerpt": "<p>As Christmas nears, Scotland Yard inspectors hunt a killer targeting men in Santa suits across London.</p>",
     "genres": [
@@ -57,18 +70,5 @@
     "stars": 4,
     "title": "Cash on Demand",
     "year": "1961"
-  },
-  {
-    "date": "2026-12-01T00:00:00.000Z",
-    "excerpt": "<p>Years after watching a man in a Santa suit murder his parents, a toy-store stock boy snaps when his boss makes him play Santa.</p>",
-    "genres": [
-      "Horror",
-      "Thriller"
-    ],
-    "image": "/_astro/silent-night-deadly-night-1984.BVWySmhD_E4ufo.png",
-    "slug": "silent-night-deadly-night-1984",
-    "stars": 3,
-    "title": "Silent Night, Deadly Night",
-    "year": "1984"
   }
 ]
