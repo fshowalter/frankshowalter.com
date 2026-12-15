@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-08T00:00:00.000Z",
+    "excerpt": "<p>As a sorority house empties out for Christmas break, a killer hiding in the attic torments the remaining residents with obscene phone calls.</p>",
+    "genres": [
+      "Horror",
+      "Mystery",
+      "Thriller"
+    ],
+    "image": "/_astro/black-christmas-1974.KAjp5ob4_2vQmhL.png",
+    "slug": "black-christmas-1974",
+    "stars": 4,
+    "title": "Black Christmas",
+    "year": "1974"
+  },
+  {
     "date": "2026-12-07T00:00:00.000Z",
     "excerpt": "<p>Ricky recounts his older brother’s killing spree over footage recycled from the first film, then his own, “Garbage day!” included.</p>",
     "genres": [
@@ -55,20 +69,5 @@
     "stars": 4,
     "title": "The Day of the Beast",
     "year": "1995"
-  },
-  {
-    "date": "2026-12-03T00:00:00.000Z",
-    "excerpt": "<p>Two days before Christmas, a charming crook posing as an insurance inspector forces a bank manager to help rob his own branch.</p>",
-    "genres": [
-      "Crime",
-      "Drama",
-      "Mystery",
-      "Thriller"
-    ],
-    "image": "/_astro/cash-on-demand-1961.BL6LwHHk_Z1K2x4E.png",
-    "slug": "cash-on-demand-1961",
-    "stars": 4,
-    "title": "Cash on Demand",
-    "year": "1961"
   }
 ]
