@@ -1,5 +1,20 @@
 [
   {
+    "date": "2026-12-12T00:00:00.000Z",
+    "excerpt": "<p>A small-time New York thief gets mistaken for a method actor and winds up in Los Angeles, where he meets an old flame, shadows a detective, and stumbles onto a murder.</p>",
+    "genres": [
+      "Comedy",
+      "Crime",
+      "Mystery",
+      "Thriller"
+    ],
+    "image": "/_astro/kiss-kiss-bang-bang-2005.SsfSZj7u_Z1uSs0G.png",
+    "slug": "kiss-kiss-bang-bang-2005",
+    "stars": 4,
+    "title": "Kiss Kiss Bang Bang",
+    "year": "2005"
+  },
+  {
     "date": "2026-12-08T00:00:00.000Z",
     "excerpt": "<p>As a sorority house empties out for Christmas break, a killer hiding in the attic torments the remaining residents with obscene phone calls.</p>",
     "genres": [
@@ -53,21 +68,5 @@
     "stars": 2,
     "title": "The Silent Partner",
     "year": "1978"
-  },
-  {
-    "date": "2026-12-03T00:00:00.000Z",
-    "excerpt": "<p>Convinced the Antichrist will be born in Madrid on Christmas Day, a priest spends Christmas Eve committing as many evil acts as possible to gain Satan’s trust and learn the address.</p>",
-    "genres": [
-      "Action",
-      "Comedy",
-      "Crime",
-      "Horror",
-      "Thriller"
-    ],
-    "image": "/_astro/the-day-of-the-beast-1995.NzQRKiMP_Z1jLc8f.png",
-    "slug": "the-day-of-the-beast-1995",
-    "stars": 4,
-    "title": "The Day of the Beast",
-    "year": "1995"
   }
 ]
