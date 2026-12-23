@@ -1,8 +1,8 @@
 import { defineConfig } from "eslint-config-frank";
-import frankFrontend from "eslint-config-frank-frontend";
+import frankAstroAndTailwind from "eslint-config-frank-astro-and-tailwind";
 
 export default defineConfig(
-  frankFrontend({ tsconfigRootDir: import.meta.dirname }),
+  frankAstroAndTailwind({ tsconfigRootDir: import.meta.dirname }),
   {
     files: ["./scripts/*.ts"],
     rules: {

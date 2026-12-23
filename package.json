@@ -34,7 +34,7 @@
   "devDependencies": {
     "@types/node": "26.6.12",
     "eslint-config-frank": "git+https://github.com/fshowalter/eslint-config-frank.git",
-    "eslint-config-frank-frontend": "git+https://github.com/fshowalter/eslint-config-frank-frontend.git",
+    "eslint-config-frank-astro-and-tailwind": "git+https://github.com/fshowalter/eslint-config-frank-astro-and-tailwind.git",
     "knip": "6.57.0",
     "prettier": "3.10.3",
     "prettier-plugin-astro": "1.1.2",
