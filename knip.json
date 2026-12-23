@@ -4,5 +4,6 @@
     "src/**/*.astro",
     "src/components/pagefind-search/pagefind-search.ts"
   ],
-  "project": ["**/*"]
+  "project": ["**/*"],
+  "stylelint": true
 }
