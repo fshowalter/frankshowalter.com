@@ -27,7 +27,6 @@
     "@takumi-rs/core": "2.23.2",
     "@takumi-rs/helpers": "2.23.2",
     "astro": "7.5.2",
-    "astro-compressor": "2.0.2",
     "sharp": "0.35.6",
     "tailwindcss": "4.3.5"
   },
