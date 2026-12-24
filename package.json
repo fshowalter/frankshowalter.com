@@ -27,11 +27,11 @@
     "@takumi-rs/helpers": "2.23.2",
     "astro": "7.5.2",
     "astro-compressor": "2.0.2",
-    "pagefind": "1.6.0",
     "sharp": "0.35.6",
     "tailwindcss": "4.3.5"
   },
   "devDependencies": {
+    "@fshowalter/astro-pagefind": "1.0.0",
     "@fshowalter/eslint-config-astro": "4.0.0",
     "@fshowalter/stylelint-config": "2.0.0",
     "@types/node": "26.6.12",
