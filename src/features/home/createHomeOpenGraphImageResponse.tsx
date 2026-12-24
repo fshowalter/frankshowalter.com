@@ -1,6 +1,6 @@
 import { componentToImageResponse } from "~/utils/componentToImageResponse";
 
-export async function createHhomeOpenGraphImageResponse(): Promise<Response> {
+export async function createHomeOpenGraphImageResponse(): Promise<Response> {
   return await componentToImageResponse(<HomeOpenGraphImage />, []);
 }
 

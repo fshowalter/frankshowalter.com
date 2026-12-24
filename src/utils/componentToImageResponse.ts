@@ -12,7 +12,7 @@ const fonts = [
   },
   {
     data: await fs.readFile("./public/fonts/Assistant/Assistant-SemiBold.ttf"),
-    name: "FrankRuhlLibre",
+    name: "Assistant",
     weight: 600,
   },
 ];
@@ -23,21 +23,21 @@ export async function componentToImageResponse(
   component: Parameters<typeof fromJsx>[0],
   images: { data: ArrayBuffer; src: string }[],
 ): Promise<Response> {
-  const { node, stylesheets } = await fromJsx(component);
+  const { css, node } = await fromJsx(component);
 
   const image = await renderer.render(node, {
+    css,
     fonts,
     format: "jpeg",
     height: 630,
     images,
     quality: 80,
-    stylesheets,
     width: 1200,
   });
 
   return new Response(image as ArrayBufferView<ArrayBuffer>, {
     headers: {
-      "Content-Type": "image/jpg",
+      "Content-Type": "image/jpeg",
     },
   });
 }
