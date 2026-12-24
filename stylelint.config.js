@@ -1,1 +1,1 @@
-export { default } from "stylelint-config-frank";
+export { default } from "@fshowalter/stylelint-config";

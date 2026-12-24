@@ -17,6 +17,11 @@
     {
       "groupName": "Takumi packages",
       "matchPackageNames": ["@takumi-rs/{/,}**"]
+    },
+    {
+      "matchPackageNames": ["@fshowalter/**"],
+      "minimumReleaseAge": null,
+      "automerge": true
     }
   ],
   "postUpdateOptions": ["npmDedupe"],

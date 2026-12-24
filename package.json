@@ -32,13 +32,13 @@
     "tailwindcss": "4.3.5"
   },
   "devDependencies": {
+    "@fshowalter/eslint-config": "1.0.1",
+    "@fshowalter/eslint-config-astro-and-tailwind": "1.0.1",
+    "@fshowalter/stylelint-config": "1.0.1",
     "@types/node": "26.6.12",
-    "eslint-config-frank": "git+https://github.com/fshowalter/eslint-config-frank.git",
-    "eslint-config-frank-astro-and-tailwind": "git+https://github.com/fshowalter/eslint-config-frank-astro-and-tailwind.git",
     "knip": "6.57.0",
     "prettier": "3.10.3",
     "prettier-plugin-astro": "1.1.2",
-    "stylelint-config-frank": "git+https://github.com/fshowalter/stylelint-config-frank.git",
     "typescript": "6.0.3"
   },
   "engines": {
