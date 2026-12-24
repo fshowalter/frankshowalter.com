@@ -22,6 +22,10 @@
       "matchPackageNames": ["@fshowalter/**"],
       "minimumReleaseAge": null,
       "automerge": true
+    },
+    {
+      "matchPackageNames": ["@fshowalter/eslint-config**"],
+      "groupName": "eslint configs"
     }
   ],
   "postUpdateOptions": ["npmDedupe"],
