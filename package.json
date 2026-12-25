@@ -20,13 +20,13 @@
   },
   "dependencies": {
     "@astrojs/check": "0.9.12",
-    "@astrojs/react": "7.1.10",
+    "@astrojs/react": "7.1.11",
     "@astrojs/sitemap": "3.7.8",
     "@fshowalter/astro-pagefind": "1.0.2",
     "@tailwindcss/vite": "4.3.5",
     "@takumi-rs/core": "2.23.2",
     "@takumi-rs/helpers": "2.23.2",
-    "astro": "7.5.2",
+    "astro": "7.5.3",
     "sharp": "0.35.6",
     "tailwindcss": "4.3.5"
   },
