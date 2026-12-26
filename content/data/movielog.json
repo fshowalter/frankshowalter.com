@@ -1,6 +1,20 @@
 [
   {
     "date": "2026-12-12T00:00:00.000Z",
+    "excerpt": "<p>A hit man comes home to New York at Christmas to kill a mobster, but an old flame and a smarmy gun dealer with pet rats get in the way.</p>",
+    "genres": [
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
+    "image": "/_astro/blast-of-silence-1961.K4vd4eHH_ZeAIqv.png",
+    "slug": "blast-of-silence-1961",
+    "stars": 3,
+    "title": "Blast of Silence",
+    "year": "1961"
+  },
+  {
+    "date": "2026-12-12T00:00:00.000Z",
     "excerpt": "<p>A small-time New York thief gets mistaken for a method actor and winds up in Los Angeles, where he meets an old flame, shadows a detective, and stumbles onto a murder.</p>",
     "genres": [
       "Comedy",
@@ -53,20 +67,5 @@
     "stars": 2,
     "title": "Don't Open Till Christmas",
     "year": "1984"
-  },
-  {
-    "date": "2026-12-05T00:00:00.000Z",
-    "excerpt": "<p>When a bank teller realizes the mall Santa outside his branch is planning a robbery, he hides most of the cash first and keeps it for himself, but the robber figures it out and comes for the money.</p>",
-    "genres": [
-      "Comedy",
-      "Crime",
-      "Drama",
-      "Thriller"
-    ],
-    "image": "/_astro/the-silent-partner-1978.CYZHHrZZ_Z1qQMFb.png",
-    "slug": "the-silent-partner-1978",
-    "stars": 2,
-    "title": "The Silent Partner",
-    "year": "1978"
   }
 ]
