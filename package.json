@@ -32,7 +32,7 @@
   },
   "devDependencies": {
     "@fshowalter/eslint-config-astro": "4.0.1",
-    "@fshowalter/stylelint-config": "2.0.0",
+    "@fshowalter/stylelint-config": "2.0.1",
     "@types/node": "26.6.12",
     "eslint": "10.17.0",
     "knip": "6.58.0",
