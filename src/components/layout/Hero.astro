@@ -82,14 +82,14 @@ if (backdropSlug) {
     <p
       class:list={[
         `
-          mt-2 mb-4 font-sans text-base font-normal
+          mt-2 mb-4 font-sans text-sm font-normal
           ${
             backdropImageProps
               ? `text-white/75 [text-shadow:1px_1px_2px_black]`
               : `text-subtle`
           }
-          tablet:text-lg
-          laptop:text-xl
+          tablet:text-base
+          laptop:text-lg
         `,
         { "text-center": centerText },
       ]}

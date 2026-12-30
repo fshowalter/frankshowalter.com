@@ -11,9 +11,8 @@ const fonts = [
     weight: 800,
   },
   {
-    data: await fs.readFile("./public/fonts/Assistant/Assistant-SemiBold.ttf"),
-    name: "Assistant",
-    weight: 600,
+    data: await fs.readFile("./public/fonts/Inter/Inter_latin_300-700.woff2"),
+    name: "Inter",
   },
 ];
 

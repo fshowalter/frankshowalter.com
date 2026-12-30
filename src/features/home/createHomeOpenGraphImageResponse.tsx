@@ -43,9 +43,9 @@ function HomeOpenGraphImage() {
           style={{
             color: "rgb(0,0,0,.6)",
             display: "flex",
-            fontFamily: "Assistant",
-            fontSize: "20px",
-            fontWeight: 600,
+            fontFamily: "Inter",
+            fontSize: "18px",
+            fontWeight: 500,
             lineHeight: "1.25",
             marginTop: "8px",
             whiteSpaceCollapse: "preserve",
